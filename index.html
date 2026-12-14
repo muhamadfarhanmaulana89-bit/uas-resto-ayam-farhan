@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Ayam Renyah Nusantara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🍗 Fuad Fried Chicken</h1>
+    <nav>
+      <a href="index.html" class="aktif">Menu</a>
+      <a href="pesanan.html">Keranjang (<span id="jumlah-keranjang">0</span>)</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Ayam goreng hangat, pesan tanpa antre</h2>
+      <p>Pilih menu atau paket hemat, lalu selesaikan pembayaran di halaman keranjang.</p>
+    </section>
+
+    <section>
+      <h2>Daftar Menu</h2>
+      <div class="alat">
+        <input type="search" id="cari" placeholder="Cari menu..." aria-label="Cari menu">
+        <button type="button" class="filter aktif" data-kategori="semua">Semua</button>
+        <button type="button" class="filter" data-kategori="ayam">Ayam</button>
+        <button type="button" class="filter" data-kategori="paket">Paket</button>
+        <button type="button" class="filter" data-kategori="minuman">Minuman</button>
+      </div>
+      <p id="pesan" class="pesan" aria-live="polite"></p>
+      <div id="daftar-menu" class="grid"></div>
+    </section>
+  </main>
+
+  <footer><p>Proyek UAS Pemrograman Web 1</p></footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

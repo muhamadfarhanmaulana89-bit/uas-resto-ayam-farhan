@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang - Ayam Renyah Nusantara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🍗 Ayam Renyah Nusantara</h1>
+    <nav>
+      <a href="index.html">Menu</a>
+      <a href="pesanan.html" class="aktif">Keranjang (<span id="jumlah-keranjang">0</span>)</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="dua-kolom">
+    <section class="kotak">
+      <h2>Keranjang</h2>
+      <div id="isi-keranjang"></div>
+      <dl class="ringkasan">
+        <dt>Subtotal</dt><dd id="subtotal">Rp 0</dd>
+        <dt>Pajak 10%</dt><dd id="pajak">Rp 0</dd>
+        <dt><strong>Total</strong></dt><dd><strong id="total">Rp 0</strong></dd>
+      </dl>
+      <button type="button" id="kosongkan" class="sekunder">Kosongkan keranjang</button>
+    </section>
+
+    <section class="kotak">
+      <h2>Data Pemesan</h2>
+      <form id="form-pesanan" novalidate>
+        <label for="nama">Nama</label>
+        <input type="text" id="nama">
+        <small id="error-nama" class="error"></small>
+
+        <label for="hp">Nomor HP</label>
+        <input type="tel" id="hp" placeholder="08xxxxxxxxxx">
+        <small id="error-hp" class="error"></small>
+
+        <label for="jenis">Jenis pesanan</label>
+        <select id="jenis">
+          <option value="">-- pilih --</option>
+          <option value="makan">Makan di tempat</option>
+          <option value="bawa">Bawa pulang</option>
+        </select>
+        <small id="error-jenis" class="error"></small>
+
+        <div id="grup-meja" hidden>
+          <label for="meja">Nomor meja (1-30)</label>
+          <input type="number" id="meja" min="1" max="30">
+          <small id="error-meja" class="error"></small>
+        </div>
+
+        <label for="bayar">Uang bayar (Rp)</label>
+        <input type="number" id="bayar" min="0">
+        <small id="error-bayar" class="error"></small>
+        <p>Kembalian: <strong id="kembalian">Rp 0</strong></p>
+
+        <button type="submit">Bayar &amp; Simpan</button>
+        <small id="error-keranjang" class="error"></small>
+      </form>
+    </section>
+
+    <article id="struk" class="kotak lebar" hidden></article>
+  </main>
+
+  <footer><p>Proyek UAS Pemrograman Web 1</p></footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pesanan.js"></script>
+</body>
+</html>

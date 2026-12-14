@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Ayam Renyah Nusantara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🍗 Ayam Renyah Nusantara</h1>
+    <nav>
+      <a href="index.html">Menu</a>
+      <a href="pesanan.html">Keranjang (<span id="jumlah-keranjang">0</span>)</a>
+      <a href="admin.html" class="aktif">Admin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="grid">
+      <article class="kotak"><h3>Total Pendapatan</h3><p class="angka" id="total-pendapatan">Rp 0</p></article>
+      <article class="kotak"><h3>Jumlah Transaksi</h3><p class="angka" id="jumlah-transaksi">0</p></article>
+      <article class="kotak"><h3>Menu Terlaris</h3><p class="angka" id="terlaris">-</p></article>
+    </section>
+
+    <section class="kotak">
+      <h2>Stok Menu</h2>
+      <form id="form-stok" novalidate>
+        <label for="pilih-menu">Menu</label>
+        <select id="pilih-menu"></select>
+        <label for="tambah-stok">Tambah stok</label>
+        <input type="number" id="tambah-stok" min="1">
+        <small id="error-stok" class="error"></small>
+        <button type="submit">Tambah</button>
+      </form>
+      <div class="tabel">
+        <table>
+          <thead><tr><th>Menu</th><th>Harga</th><th>Stok</th></tr></thead>
+          <tbody id="tabel-stok"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="kotak">
+      <h2>Riwayat Transaksi</h2>
+      <div class="tabel">
+        <table>
+          <thead><tr><th>Kode</th><th>Waktu</th><th>Pemesan</th><th>Pesanan</th><th>Total</th></tr></thead>
+          <tbody id="tabel-transaksi"></tbody>
+        </table>
+      </div>
+      <button type="button" id="hapus-riwayat" class="sekunder">Hapus riwayat</button>
+    </section>
+  </main>
+
+  <footer><p>Proyek UAS Pemrograman Web 1</p></footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
